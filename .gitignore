@@ -1,0 +1,23 @@
+# MATLAB and Simulink generated files
+*.asv
+*.autosave
+*.m~
+*.slxc
+*.slx.r20*
+slprj/
+codegen/
+*_grt_rtw/
+*_ert_rtw/
+.SimulinkProject/
+
+# Local measurement data and generated outputs
+system-identification/data/*.csv
+system-identification/data/*.xls
+system-identification/data/*.xlsx
+results/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
